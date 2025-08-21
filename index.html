@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentence Rearrangement Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sentence Rearrangement</h1>
+        <p class="instructions">
+            Drag and drop the words to arrange them in the correct order to form a proper sentence.
+        </p>
+        
+        <div class="sentence-container" id="sentenceContainer">
+            <div class="word-block">code</div>
+            <div class="word-block">I</div>
+            <div class="word-block">like</div>
+            <div class="word-block">to</div>
+        </div>
+        
+        <button class="check-button" id="checkButton">Check Answer</button>
+        
+        <div class="result-message" id="resultMessage"></div>
+        
+        <button class="reset-button" id="resetButton">Try Another Sentence</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+    <script src="sourcegerman.js"></script>
+</body>
+</html> 
